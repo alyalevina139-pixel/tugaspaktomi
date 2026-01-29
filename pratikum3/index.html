@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Web Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">Logo</div>
+    <nav class="nav-links">
+        <ul class="menu-utama">
+            <li class="menu-item"><a href="#">Home</a></li>
+            <li class="menu-item has-sub-menu"><a href="#">Data</a>
+                <ul class="submenu">
+                    <li><a href="#">Mahasiswa</a></li>
+                    <li><a href="#">Mata Kuliah</a></li>
+                    <li><a href="#">Kelas</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+  </header>
+
+  <section class="hero">
+    <h1>Responsive Web Page</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna.</p>
+  </section>
+
+  <main>
+    <div class="left-content">
+      <div class="cards">
+        <div class="card">
+          <div class="img"></div>
+          <h3>Heading</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+        <div class="card">
+          <div class="img"></div>
+          <h3>Heading</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+        <div class="card">
+          <div class="img"></div>
+          <h3>Heading</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+      </div>
+    </div>
+
+    <aside class="sidebar">
+      <h3>Sidebar</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>© 2024 Example - All rights reserved.</p>
+  </footer>
+
+  <script>
+  const menuItem = document.querySelector('.has-sub-menu');
+  menuItem.addEventListener('click', () => {
+    menuItem.classList.toggle('show');
+  });
+</script>
+
+
+
+</body>
+</html>
