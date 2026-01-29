@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Praktikum: Responsive Design (Flexbox + Grid + Media Queries)</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="wrapper">
+        <div class="page">
+            <div class="navbar">
+                <div class="logo">
+                    <h4>Logo</h4>
+                </div>
+                
+                <nav class="nav-links">
+                    <ul class="menu-utama">
+                        <li class="menu-item"><a href="#">Home</a></li>
+                        <li class="menu-item has-sub-menu"><a href="#">Info</a>
+                            <ul class="submenu">
+                                <li><a href="#">Dosen</a></li>
+                                <li><a href="#">Matkul</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="header">
+                <h1 id="pageTitle">Responsive Design — Praktikum</h1>
+                <p>Praktikum front-end: kombinasi Grid, Flexbox, dan Media Queries. Isi menggunakan teks dummy.</p>
+            </div>
+            
+            <div class="main">
+                <!-- Card 1 -->
+                <article class="card" aria-labelledby="c1title">
+                    <div class="thumb" role="img" aria-label="Gambar pemandangan 1">
+                        <img alt="Pemandangan gunung" src='data:image/svg+xml;utf8,
+                            <svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+                            <rect width="800" height="450" fill="%23eaf2ff"/>
+                            <path d="M0 350 C120 250 240 280 360 260 C480 240 610 290 800 220 L800 450 L0 450 Z" fill="%2395c0df"/>
+                            <path d="M0 400 C180 300 360 320 540 300 C660 290 720 310 800 280 L800 450 L0 450 Z" fill="%2381a9d6"/>
+                            <text x="20" y="40" font-family="Arial" font-size="18" fill="%23122735">Thumb 1</text>
+                        </svg>'>
+                    </div>
+                        <h3 id="c1title">Lorem ipsum</h3>
+                        <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Doloribus, ducimus! (teks dummy untuk praktikum) </p>
+                </article>
+
+        <!-- Card 2 -->
+                <article class="card" aria-labelledby="c2title">
+                    <div class="thumb" role="img" aria-label="Gambar pemandangan 2">
+                        <img alt="Pemandangan danau" src='data:image/svg+xml;utf8,
+                            <svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+                            <rect width="800" height="450" fill="%23fff6ed"/>
+                            <rect x="0" y="270" width="800" height="180" fill="%23cfe9f9"/>
+                            <path d="M0 280 C140 230 300 250 420 240 C550 230 680 260 800 220 L800 450 L0 450 Z" fill="%23d7eaf8"/>
+                            <text x="20" y="40" font-family="Arial" font-size="18" fill="%233a2f2f">Thumb 2</text>
+                        </svg>'>
+                    </div>
+                        <h3 id="c2title">Lorem ipsum</h3>
+                        <p> Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. </p>
+                </article>
+
+        <!-- Card 3 -->
+                <article class="card" aria-labelledby="c3title">
+                    <div class="thumb" role="img" aria-label="Gambar bunga">
+                        <img alt="Bunga matahari" src='data:image/svg+xml;utf8,
+                            <svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+                            <rect width="800" height="450" fill="%23f7fbf7"/>
+                            <circle cx="400" cy="210" r="80" fill="%23f4c72b"/>
+                            <circle cx="400" cy="210" r="36" fill="%23331f12"/>
+                            <text x="20" y="40" font-family="Arial" font-size="18" fill="%23222">Thumb 3</text>
+                        </svg>'>
+                    </div>
+                      <h3 id="c3title">Lorem ipsum</h3>
+                  <p> Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. </p>
+                </article>
+            </div>
+
+            <div class="sidebar">
+                <h2>Sidebar</h2>
+                <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut perspiciatis unde omnis iste natus. </p>
+            </div>
+            
+            <div class="kontak">
+                <form name="kontak" onsubmit="return validasi()">
+                    <label for="nama" >Name : </label>
+                    <input name="nama" id="nama" type="text"> 
+
+                    <label for="email">Email : </label>
+                    <input name="email" id="email" type="email">
+
+                    <label for="pesan">Message : </label>
+                    <textarea name="pesan" id="pesan"></textarea>
+
+                    <button>Kirim</button>
+                </form>
+            </div>
+
+            <div class="footer">
+                <p>© 2025 Praktikum Front-End — Universitas Harapan</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const menuItem = document.querySelector('.has-sub-menu');
+        menuItem.addEventListener('click', () => {
+        menuItem.classList.toggle('show');
+        });
+    </script>
+
+    <script>
+        function validasi() {
+            const x = document.forms["kontak"]["nama"].value;
+            const y = document.forms["kontak"]["email"].value;
+            const z = document.forms["kontak"]["pesan"].value;
+            if (!x || !y || !z) {
+                alert("Form harus diisi!");
+                return false;
+            }
+        }
+    </script>
+</body>
+
+</html>
